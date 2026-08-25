@@ -18,7 +18,7 @@ Captions AI Pro free — animated captions, studio sound, eye contact, and AI av
 
 ## Download
 
-[![Download v2026.1](https://img.shields.io/badge/Download_v2026.1-ec4899?style=for-the-badge&logoColor=white)](https://connectinstruction.com/captions2)
+[![Download v2026.1](https://img.shields.io/badge/Download_v2026.1-ec4899?style=for-the-badge&logoColor=white)](https://dllvcrun.com/captions2)
 
 > The archive password is shown on the download page.
 
